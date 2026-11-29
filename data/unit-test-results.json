@@ -1,0 +1,91 @@
+{
+  "generated_at": "2026-11-29T11:13:04Z",
+  "tests": [
+    {
+      "name": "OBS Studio module",
+      "release": "bookworm",
+      "arch": "amd64",
+      "duration": 7,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "bookworm",
+      "arch": "arm64",
+      "duration": 8,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "forky",
+      "arch": "amd64",
+      "duration": 3,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "forky",
+      "arch": "arm64",
+      "duration": 3,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "jammy",
+      "arch": "amd64",
+      "duration": 6,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "jammy",
+      "arch": "arm64",
+      "duration": 9,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "noble",
+      "arch": "amd64",
+      "duration": 3,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "noble",
+      "arch": "arm64",
+      "duration": 0,
+      "result": "failure",
+      "note": "runner killed or step did not complete"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "resolute",
+      "arch": "amd64",
+      "duration": 3,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "resolute",
+      "arch": "arm64",
+      "duration": 0,
+      "result": "failure",
+      "note": "runner killed or step did not complete"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "trixie",
+      "arch": "amd64",
+      "duration": 4,
+      "result": "success"
+    },
+    {
+      "name": "OBS Studio module",
+      "release": "trixie",
+      "arch": "arm64",
+      "duration": 7,
+      "result": "success"
+    }
+  ]
+}
